@@ -1,7 +1,7 @@
 |---|
 |:---|
 |**メニュー**|
-|[トップページ]|
+|[トップページ](https://github.com/Melnus/Preparate-Avatar-Cross-VRS-WIKI/wiki)|
 |**ライセンス**|
 |[[クリエイティブコモンズ]]|
 |[[MITライセンス]]|
