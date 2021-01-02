@@ -48,7 +48,7 @@
 |[[Unreal Engine]]|
 |**VRサービス**|
 |[[VRchat]]|
-|[[NeosVR]]|
+|[NeosVR(日本語Wiki)](https://neosvrjp.memo.wiki/)|
 |[[LavenderVR]]|
 |[[TECO]]|
 |[[Mozilla Hub]]|
